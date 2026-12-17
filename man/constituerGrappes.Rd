@@ -9,16 +9,12 @@ constituerGrappes(iNbObsMin, mEffectifs)
 \arguments{
 \item{iNbObsMin}{\itemize{
 \item An \code{integer} representing the minimum number of elements in each cluster
-\itemize{
 \item Un \code{data.frame} représentant le nombre minimum d'éléments dans chaque grappe.)
-}
 }}
 
 \item{mEffectifs}{\itemize{
 \item staffing matrix for each cell (\code{matrix}).
-\itemize{
 \item matrice des effectifs pour chaque case (\code{matrix}). .)
-}
 }}
 }
 \value{
